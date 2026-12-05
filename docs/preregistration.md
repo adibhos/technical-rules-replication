@@ -135,4 +135,11 @@ tradable; parts 1–3 are statistical tests, as in BLL).
 
 ## Changes
 
-(none yet)
+- **2026-12-04, after the pre-registered part-5 run (results seen):** SPY traded only about $14M a day (median)
+  in 1994 and 1995 and $51M in 1996. The pipeline marks it ineligible until late 1996 (the $50M liquidity
+  filter), and the engine's 1%-of-daily-volume order cap limits a $1M book to about a tenth of its target in
+  1994–95. So every run, **buy and hold included**, sat mostly in cash for 1994–96 and placed hundreds of small
+  top-up orders (buy and hold: 650 fills by 1999, about 8 after). That is a data artefact, not a property of the
+  rule. **Added:** the same part-5 study, unchanged except that it starts on 1997-01-02, the first session of
+  the first full year in which SPY is eligible every day. Both are reported; the 1994 run stays the
+  pre-registered one and its verdict is reported first.
