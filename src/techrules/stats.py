@@ -21,7 +21,7 @@ import pandas as pd
 from .rules import HOLD_DAYS, Rule, event_signals, forward_sum, vma_state
 
 COLUMNS = ["rule", "kind", "n_buy", "n_sell", "mean_buy", "mean_sell", "buy_gt0", "sell_gt0", "buy_sell",
-           "t_buy", "t_sell", "t_buy_sell", "mean_all", "sd_all", "n_all"]
+           "t_buy", "t_sell", "t_buy_sell", "mean_all", "sd_all", "n_all", "sd_buy", "sd_sell"]
 
 
 def log_returns_next(price: np.ndarray) -> np.ndarray:

@@ -1,0 +1,631 @@
+{
+  "last_date_used": "2026-11-30",
+  "tables": {
+    "replication": {
+      "start": "1928-10-17",
+      "end": "1986-12-31",
+      "role": "primary",
+      "VMA_average_t_buy_sell": 3.275867942145447,
+      "FMA_average_t_buy_sell": 1.978939075401168,
+      "TRB_average_t_buy_sell": 2.5215018312382047,
+      "VMA_average_buy_sell": 0.0006969086443753157,
+      "FMA_average_buy_sell": 0.010652021360363022,
+      "TRB_average_buy_sell": 0.012474427810107436,
+      "rules_t_buy_sell_above_1.96": 32
+    },
+    "rep_1928_1938": {
+      "start": "1928-10-17",
+      "end": "1938-12-30",
+      "role": "subperiod",
+      "VMA_average_t_buy_sell": 1.6286897029018388,
+      "FMA_average_t_buy_sell": 1.2374116354893707,
+      "TRB_average_t_buy_sell": 2.6292939696306523,
+      "VMA_average_buy_sell": 0.0014614052183051394,
+      "FMA_average_buy_sell": 0.0338849700809276,
+      "TRB_average_buy_sell": 0.045758102565741664,
+      "rules_t_buy_sell_above_1.96": 10
+    },
+    "rep_1939_1962": {
+      "start": "1939-01-03",
+      "end": "1962-06-29",
+      "role": "subperiod",
+      "VMA_average_t_buy_sell": 1.904215935853553,
+      "FMA_average_t_buy_sell": 1.0116595191804671,
+      "TRB_average_t_buy_sell": 0.8547781353999193,
+      "VMA_average_buy_sell": 0.0004889028288811289,
+      "FMA_average_buy_sell": 0.005765128703524537,
+      "TRB_average_buy_sell": 0.005434011395589283,
+      "rules_t_buy_sell_above_1.96": 11
+    },
+    "rep_1962_1986": {
+      "start": "1962-07-02",
+      "end": "1986-12-31",
+      "role": "subperiod",
+      "VMA_average_t_buy_sell": 2.152465410237573,
+      "FMA_average_t_buy_sell": 1.559786120754384,
+      "TRB_average_t_buy_sell": -0.4429139049379828,
+      "VMA_average_buy_sell": 0.0004691032729257828,
+      "FMA_average_buy_sell": 0.009586838931020901,
+      "TRB_average_buy_sell": -0.0023869129233809456,
+      "rules_t_buy_sell_above_1.96": 18
+    },
+    "out_of_sample": {
+      "start": "1987-01-02",
+      "end": "2026-11-30",
+      "role": "primary",
+      "VMA_average_t_buy_sell": -0.36363975248875513,
+      "FMA_average_t_buy_sell": -0.05269946799952102,
+      "TRB_average_t_buy_sell": -1.132201733669973,
+      "VMA_average_buy_sell": -9.690460311115842e-05,
+      "FMA_average_buy_sell": -0.0003287409022040871,
+      "TRB_average_buy_sell": -0.006491389349682117,
+      "rules_t_buy_sell_above_1.96": 0
+    },
+    "oos_1987_1996": {
+      "start": "1987-01-02",
+      "end": "1996-12-31",
+      "role": "subperiod",
+      "VMA_average_t_buy_sell": -0.3096707259988667,
+      "FMA_average_t_buy_sell": 0.6373405143146745,
+      "TRB_average_t_buy_sell": -1.2602833343039388,
+      "VMA_average_buy_sell": -0.00015029036414095933,
+      "FMA_average_buy_sell": 0.007566628346653448,
+      "TRB_average_buy_sell": -0.020290497698257273,
+      "rules_t_buy_sell_above_1.96": 3
+    },
+    "oos_1997_end": {
+      "start": "1997-01-02",
+      "end": "2026-11-30",
+      "role": "subperiod",
+      "VMA_average_t_buy_sell": -0.2776035368176655,
+      "FMA_average_t_buy_sell": -0.3843971434438316,
+      "TRB_average_t_buy_sell": -0.8000835862486609,
+      "VMA_average_buy_sell": -8.782614962463733e-05,
+      "FMA_average_buy_sell": -0.0028855582433831954,
+      "TRB_average_buy_sell": -0.004930095996411269,
+      "rules_t_buy_sell_above_1.96": 0
+    }
+  },
+  "snooping": {
+    "replication|mean|out": {
+      "best": 0,
+      "stat": 0.0003490982777234183,
+      "rc_p": 0.002,
+      "spa_p": 0.01,
+      "nominal_p": 0.0,
+      "n": 14592,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "VMA(1,50,0)",
+      "best_annual": 0.08797276598630141,
+      "start": "1928-10-17",
+      "end": "1986-12-31"
+    },
+    "replication|mean|buy_hold": {
+      "best": 0,
+      "stat": 0.00018286281104331467,
+      "rc_p": 0.242,
+      "spa_p": 0.316,
+      "nominal_p": 0.1,
+      "n": 14592,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "VMA(1,50,0)",
+      "best_annual": 0.0460814283829153,
+      "start": "1928-10-17",
+      "end": "1986-12-31"
+    },
+    "rep_1928_1938|mean|out": {
+      "best": 37,
+      "stat": 0.0008706916047518819,
+      "rc_p": 0.072,
+      "spa_p": 0.006,
+      "nominal_p": 0.0,
+      "n": 2547,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "TRB(1,50,0.01)",
+      "best_annual": 0.21941428439747424,
+      "start": "1928-10-17",
+      "end": "1938-12-30"
+    },
+    "rep_1928_1938|mean|buy_hold": {
+      "best": 37,
+      "stat": 0.001071071208511709,
+      "rc_p": 0.128,
+      "spa_p": 0.092,
+      "nominal_p": 0.028,
+      "n": 2547,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "TRB(1,50,0.01)",
+      "best_annual": 0.26990994454495065,
+      "start": "1928-10-17",
+      "end": "1938-12-30"
+    },
+    "rep_1939_1962|mean|out": {
+      "best": 0,
+      "stat": 0.0003325606907475633,
+      "rc_p": 0.01,
+      "spa_p": 0.036,
+      "nominal_p": 0.004,
+      "n": 5888,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "VMA(1,50,0)",
+      "best_annual": 0.08380529406838595,
+      "start": "1939-01-03",
+      "end": "1962-06-29"
+    },
+    "rep_1939_1962|mean|buy_hold": {
+      "best": 0,
+      "stat": 8.599747212539918e-05,
+      "rc_p": 0.58,
+      "spa_p": 0.606,
+      "nominal_p": 0.278,
+      "n": 5888,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "VMA(1,50,0)",
+      "best_annual": 0.021671362975600593,
+      "start": "1939-01-03",
+      "end": "1962-06-29"
+    },
+    "rep_1962_1986|mean|out": {
+      "best": 0,
+      "stat": 0.00032896355588973094,
+      "rc_p": 0.004,
+      "spa_p": 0.004,
+      "nominal_p": 0.0,
+      "n": 6157,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "VMA(1,50,0)",
+      "best_annual": 0.08289881608421219,
+      "start": "1962-07-02",
+      "end": "1986-12-31"
+    },
+    "rep_1962_1986|mean|buy_hold": {
+      "best": 0,
+      "stat": 8.788664354198831e-05,
+      "rc_p": 0.56,
+      "spa_p": 0.574,
+      "nominal_p": 0.26,
+      "n": 6157,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "VMA(1,50,0)",
+      "best_annual": 0.022147434172581054,
+      "start": "1962-07-02",
+      "end": "1986-12-31"
+    },
+    "out_of_sample|mean|out": {
+      "best": 10,
+      "stat": 0.0001521876336954302,
+      "rc_p": 0.244,
+      "spa_p": 0.6,
+      "nominal_p": 0.072,
+      "n": 10053,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "VMA(2,200,0)",
+      "best_annual": 0.038351283691248406,
+      "start": "1987-01-02",
+      "end": "2026-11-27"
+    },
+    "out_of_sample|mean|buy_hold": {
+      "best": 10,
+      "stat": -0.00018548064490837921,
+      "rc_p": 0.996,
+      "spa_p": 0.614,
+      "nominal_p": 0.894,
+      "n": 10053,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "VMA(2,200,0)",
+      "best_annual": -0.046741122516911565,
+      "start": "1987-01-02",
+      "end": "2026-11-27"
+    },
+    "oos_1987_1996|mean|out": {
+      "best": 4,
+      "stat": 0.00028457164808486123,
+      "rc_p": 0.218,
+      "spa_p": 0.31,
+      "nominal_p": 0.028,
+      "n": 2529,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "VMA(1,200,0)",
+      "best_annual": 0.07171205531738503,
+      "start": "1987-01-02",
+      "end": "1996-12-31"
+    },
+    "oos_1987_1996|mean|buy_hold": {
+      "best": 4,
+      "stat": -0.00014858072562021,
+      "rc_p": 0.992,
+      "spa_p": 0.766,
+      "nominal_p": 0.74,
+      "n": 2529,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "VMA(1,200,0)",
+      "best_annual": -0.03744234285629292,
+      "start": "1987-01-02",
+      "end": "1996-12-31"
+    },
+    "oos_1997_end|mean|out": {
+      "best": 14,
+      "stat": 0.00013338377951272379,
+      "rc_p": 0.42,
+      "spa_p": 0.83,
+      "nominal_p": 0.136,
+      "n": 7524,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "VMA(5,150,0)",
+      "best_annual": 0.03361271243720639,
+      "start": "1997-01-02",
+      "end": "2026-11-27"
+    },
+    "oos_1997_end|mean|buy_hold": {
+      "best": 14,
+      "stat": -0.00017218996473288716,
+      "rc_p": 0.986,
+      "spa_p": 0.686,
+      "nominal_p": 0.836,
+      "n": 7524,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "VMA(5,150,0)",
+      "best_annual": -0.043391871112687566,
+      "start": "1997-01-02",
+      "end": "2026-11-27"
+    },
+    "sharpe_1954_1986|sharpe|zero": {
+      "best": 32,
+      "stat": 0.029692161466862866,
+      "rc_p": 0.116,
+      "spa_p": 0.044,
+      "nominal_p": 0.002,
+      "n": 8297,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "FMA(5,150,0)",
+      "best_annual": 0.4713484507757637,
+      "buy_hold_annual": 0.16498681126725523,
+      "start": "1954-01-04",
+      "end": "1986-12-31"
+    },
+    "sharpe_out_of_sample|sharpe|zero": {
+      "best": 10,
+      "stat": 0.00833123993129467,
+      "rc_p": 0.88,
+      "spa_p": 0.858,
+      "nominal_p": 0.14,
+      "n": 10053,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "VMA(2,200,0)",
+      "best_annual": 0.13225433382609927,
+      "buy_hold_annual": 0.38768242344462667,
+      "start": "1987-01-02",
+      "end": "2026-11-27"
+    }
+  },
+  "bootstrap": {
+    "replication": {
+      "params": {
+        "ar1": {
+          "a": 0.0001614213685564731,
+          "rho": 0.028285479701393466
+        },
+        "garch_m": {
+          "mu": 0.0004166361012440197,
+          "lam": 0.05901303789913231,
+          "omega": 7.071841167017643e-07,
+          "alpha": 0.08081244692408047,
+          "beta": 0.9149483620044175,
+          "loglik": 48123.73855382792
+        }
+      },
+      "sims": 500,
+      "averages": {
+        "random_walk": {
+          "VMA average": {
+            "mean_buy": 0.002,
+            "mean_sell": 1.0,
+            "buy_sell": 0.0,
+            "sd_buy": 1.0,
+            "sd_sell": 0.0
+          },
+          "FMA average": {
+            "mean_buy": 0.024,
+            "mean_sell": 0.996,
+            "buy_sell": 0.0,
+            "sd_buy": 0.458,
+            "sd_sell": 0.0
+          },
+          "TRB average": {
+            "mean_buy": 0.044,
+            "mean_sell": 1.0,
+            "buy_sell": 0.0,
+            "sd_buy": 1.0,
+            "sd_sell": 0.0
+          }
+        },
+        "ar1": {
+          "VMA average": {
+            "mean_buy": 0.024,
+            "mean_sell": 1.0,
+            "buy_sell": 0.0,
+            "sd_buy": 1.0,
+            "sd_sell": 0.0
+          },
+          "FMA average": {
+            "mean_buy": 0.032,
+            "mean_sell": 0.994,
+            "buy_sell": 0.002,
+            "sd_buy": 0.63,
+            "sd_sell": 0.006
+          },
+          "TRB average": {
+            "mean_buy": 0.12,
+            "mean_sell": 0.998,
+            "buy_sell": 0.0,
+            "sd_buy": 0.998,
+            "sd_sell": 0.0
+          }
+        },
+        "garch_m": {
+          "VMA average": {
+            "mean_buy": 0.004,
+            "mean_sell": 0.926,
+            "buy_sell": 0.016,
+            "sd_buy": 0.716,
+            "sd_sell": 0.422
+          },
+          "FMA average": {
+            "mean_buy": 0.042,
+            "mean_sell": 0.95,
+            "buy_sell": 0.018,
+            "sd_buy": 0.572,
+            "sd_sell": 0.342
+          },
+          "TRB average": {
+            "mean_buy": 0.058,
+            "mean_sell": 0.86,
+            "buy_sell": 0.06,
+            "sd_buy": 0.858,
+            "sd_sell": 0.33
+          }
+        }
+      }
+    },
+    "out_of_sample": {
+      "params": {
+        "ar1": {
+          "a": 0.00035858036546379415,
+          "rho": -0.06873836603906662
+        },
+        "garch_m": {
+          "mu": 0.0006384569399542365,
+          "lam": 0.019115776625119516,
+          "omega": 2.4353518311736014e-06,
+          "alpha": 0.11782851848359001,
+          "beta": 0.8644659381125698,
+          "loglik": 32766.8378426063
+        }
+      },
+      "sims": 500,
+      "averages": {
+        "random_walk": {
+          "VMA average": {
+            "mean_buy": 0.568,
+            "mean_sell": 0.4,
+            "buy_sell": 0.634,
+            "sd_buy": 1.0,
+            "sd_sell": 0.0
+          },
+          "FMA average": {
+            "mean_buy": 0.588,
+            "mean_sell": 0.518,
+            "buy_sell": 0.556,
+            "sd_buy": 0.996,
+            "sd_sell": 0.02
+          },
+          "TRB average": {
+            "mean_buy": 0.75,
+            "mean_sell": 0.104,
+            "buy_sell": 0.914,
+            "sd_buy": 1.0,
+            "sd_sell": 0.0
+          }
+        },
+        "ar1": {
+          "VMA average": {
+            "mean_buy": 0.446,
+            "mean_sell": 0.558,
+            "buy_sell": 0.384,
+            "sd_buy": 1.0,
+            "sd_sell": 0.0
+          },
+          "FMA average": {
+            "mean_buy": 0.458,
+            "mean_sell": 0.658,
+            "buy_sell": 0.328,
+            "sd_buy": 0.95,
+            "sd_sell": 0.012
+          },
+          "TRB average": {
+            "mean_buy": 0.62,
+            "mean_sell": 0.25,
+            "buy_sell": 0.75,
+            "sd_buy": 1.0,
+            "sd_sell": 0.0
+          }
+        },
+        "garch_m": {
+          "VMA average": {
+            "mean_buy": 0.454,
+            "mean_sell": 0.168,
+            "buy_sell": 0.768,
+            "sd_buy": 0.996,
+            "sd_sell": 0.092
+          },
+          "FMA average": {
+            "mean_buy": 0.462,
+            "mean_sell": 0.306,
+            "buy_sell": 0.646,
+            "sd_buy": 0.87,
+            "sd_sell": 0.408
+          },
+          "TRB average": {
+            "mean_buy": 0.654,
+            "mean_sell": 0.144,
+            "buy_sell": 0.872,
+            "sd_buy": 1.0,
+            "sd_sell": 0.272
+          }
+        }
+      }
+    }
+  },
+  "tables_unrepaired": {
+    "replication": {
+      "start": "1928-10-17",
+      "end": "1986-12-31",
+      "role": "primary",
+      "VMA_average_t_buy_sell": 3.1684824867808072,
+      "FMA_average_t_buy_sell": 1.912020540142227,
+      "TRB_average_t_buy_sell": 2.5208641964257033,
+      "VMA_average_buy_sell": 0.0006789868801536011,
+      "FMA_average_buy_sell": 0.010286364568576567,
+      "TRB_average_buy_sell": 0.012474427810107436,
+      "rules_t_buy_sell_above_1.96": 32
+    },
+    "rep_1928_1938": {
+      "start": "1928-10-17",
+      "end": "1938-12-30",
+      "role": "subperiod",
+      "VMA_average_t_buy_sell": 1.508715931287882,
+      "FMA_average_t_buy_sell": 1.1325465417012663,
+      "TRB_average_t_buy_sell": 2.628060531717878,
+      "VMA_average_buy_sell": 0.0013705173199632938,
+      "FMA_average_buy_sell": 0.031174030362630396,
+      "TRB_average_buy_sell": 0.045758102565741664,
+      "rules_t_buy_sell_above_1.96": 8
+    },
+    "rep_1939_1962": {
+      "start": "1939-01-03",
+      "end": "1962-06-29",
+      "role": "subperiod",
+      "VMA_average_t_buy_sell": 1.904215935853553,
+      "FMA_average_t_buy_sell": 1.0116595191804671,
+      "TRB_average_t_buy_sell": 0.8547781353999193,
+      "VMA_average_buy_sell": 0.0004889028288811289,
+      "FMA_average_buy_sell": 0.005765128703524537,
+      "TRB_average_buy_sell": 0.005434011395589283,
+      "rules_t_buy_sell_above_1.96": 11
+    },
+    "rep_1962_1986": {
+      "start": "1962-07-02",
+      "end": "1986-12-31",
+      "role": "subperiod",
+      "VMA_average_t_buy_sell": 2.152465410237573,
+      "FMA_average_t_buy_sell": 1.559786120754384,
+      "TRB_average_t_buy_sell": -0.4429139049379828,
+      "VMA_average_buy_sell": 0.0004691032729257828,
+      "FMA_average_buy_sell": 0.009586838931020901,
+      "TRB_average_buy_sell": -0.0023869129233809456,
+      "rules_t_buy_sell_above_1.96": 18
+    }
+  },
+  "snooping_unrepaired": {
+    "replication|mean|out": {
+      "best": 0,
+      "stat": 0.0003272447717479332,
+      "rc_p": 0.002,
+      "spa_p": 0.014,
+      "nominal_p": 0.0,
+      "n": 14592,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "VMA(1,50,0)",
+      "best_annual": 0.08246568248047917,
+      "start": "1928-10-17",
+      "end": "1986-12-31"
+    },
+    "replication|mean|buy_hold": {
+      "best": 0,
+      "stat": 0.00016100930506783017,
+      "rc_p": 0.314,
+      "spa_p": 0.38,
+      "nominal_p": 0.132,
+      "n": 14592,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "VMA(1,50,0)",
+      "best_annual": 0.0405743448770932,
+      "start": "1928-10-17",
+      "end": "1986-12-31"
+    },
+    "rep_1928_1938|mean|out": {
+      "best": 37,
+      "stat": 0.0008706916047518819,
+      "rc_p": 0.076,
+      "spa_p": 0.006,
+      "nominal_p": 0.0,
+      "n": 2547,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "TRB(1,50,0.01)",
+      "best_annual": 0.21941428439747424,
+      "start": "1928-10-17",
+      "end": "1938-12-30"
+    },
+    "rep_1928_1938|mean|buy_hold": {
+      "best": 37,
+      "stat": 0.0010710712085117086,
+      "rc_p": 0.134,
+      "spa_p": 0.09,
+      "nominal_p": 0.028,
+      "n": 2547,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "TRB(1,50,0.01)",
+      "best_annual": 0.26990994454495054,
+      "start": "1928-10-17",
+      "end": "1938-12-30"
+    },
+    "sharpe_1954_1986|sharpe|zero": {
+      "best": 32,
+      "stat": 0.029692161466862866,
+      "rc_p": 0.116,
+      "spa_p": 0.044,
+      "nominal_p": 0.002,
+      "n": 8297,
+      "n_rules": 42,
+      "n_boot": 500,
+      "best_rule": "FMA(5,150,0)",
+      "best_annual": 0.4713484507757637,
+      "buy_hold_annual": 0.16498681126725523,
+      "start": "1954-01-04",
+      "end": "1986-12-31"
+    }
+  },
+  "verdicts": {
+    "replication": {
+      "vma_average_t_above_1.96": true,
+      "rc_p_below_0.05": true,
+      "forecasts": true
+    },
+    "out_of_sample": {
+      "vma_average_t_above_1.96": false,
+      "rc_p_below_0.05": false,
+      "forecasts": false
+    }
+  },
+  "runtime_seconds": 228
+}

@@ -1,0 +1,27 @@
+replication: 0s
+rep_1928_1938: 0s
+rep_1939_1962: 0s
+rep_1962_1986: 0s
+out_of_sample: 1s
+oos_1987_1996: 1s
+oos_1997_end: 1s
+snooping: 38s
+bootstrap replication: 103s
+bootstrap out_of_sample: 176s
+replication_unrepaired: 176s
+rep_1928_1938_unrepaired: 176s
+rep_1939_1962_unrepaired: 176s
+rep_1962_1986_unrepaired: 177s
+snooping_unrepaired: 228s
+{
+ "replication": {
+  "vma_average_t_above_1.96": true,
+  "rc_p_below_0.05": true,
+  "forecasts": true
+ },
+ "out_of_sample": {
+  "vma_average_t_above_1.96": false,
+  "rc_p_below_0.05": false,
+  "forecasts": false
+ }
+}
