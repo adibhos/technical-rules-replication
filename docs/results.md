@@ -6,6 +6,10 @@ closes) unless marked; SPY through the quantcore pipeline. Raw outputs: [`result
 [`results/traded/`](results/traded/). Scripts: `scripts/index_study.py` (4 minutes), `scripts/traded_study.py`,
 `scripts/index_charts.py`.
 
+**Part 5 has two runs.** The pre-registered run starts in 1994; SPY was too illiquid in 1994–96 for the
+pipeline's liquidity rules, which kept every run, buy and hold included, mostly in cash. A run from 1997 was
+added and logged as a change in the pre-registration; both are reported.
+
 **BLL's paper has not been read yet** (requested). So nothing here is compared with BLL's own numbers, the
 BLL 26 are not yet marked inside the 42-rule family, and the t-statistic definition is ours (see the
 pre-registration). The comparisons with STW use numbers transcribed from STW's discussion-paper version
@@ -108,9 +112,49 @@ Sharpe criterion (rules earn T-bills when neutral; benchmark Sharpe 0):
   STW report the same kind of collapse for 1987–1996 on the Dow (BLL-universe Sharpe 0.28, RC p 0.721).
 - Unrepaired series: replication RC p 0.002, SPA 0.014; unchanged conclusions.
 
-## 5. Traded on SPY, 1994–2026
+## 5. Traded on SPY
 
-(To be added when `scripts/traded_study.py` finishes.)
+VMA(1,200,0), long / cash, through the quantcore engine: limit orders at the signal close, IBKR costs (1 bp
+spread, 1 bp slippage), cash at T-bills, $1M start, engine drawdown overlays off. Sharpe ratios are excess over
+T-bills (daily × √252). Outputs: [`results/traded/`](results/traded/) (1994),
+[`results/traded_1997/`](results/traded_1997/) (1997).
+
+### Verdict: the 200-day rule does not "work" on SPY (pre-registered: 1 of 3; from 1997: 2 of 3)
+
+| Pre-registered criterion | 1994 start (pre-registered) | 1997 start (added) |
+|---|---|---|
+| Sharpe above buy and hold, 90% bootstrap interval of the difference above 0 | 0.51 vs 0.46, [−0.15, 0.26]: **no** | 0.52 vs 0.46, [−0.18, 0.28]: **no** |
+| Random-timing p < 0.05 (100 runs) | 0.079: **no** | 0.0495 (4 of 100 runs at least as good): yes, just |
+| With market orders, Sharpe still above buy and hold | 0.48 vs 0.46: yes | 0.49 vs 0.47: yes |
+
+![SPY](results/traded_1997/spy_rule.png)
+
+### 1997–2026 in detail
+
+| | 200-day rule | Buy and hold |
+|---|---:|---:|
+| Sharpe (excess over T-bills) | **0.52** | 0.46 |
+| CAGR | 8.2% | 9.5% |
+| Volatility | 12.1% | 18.4% |
+| Maximum drawdown | **−21.0%** | −53.6% |
+| Time in SPY | 76% | 100% |
+| Fills | 199 | 12 |
+| Costs ($1M start) | $82.7k | $0.3k |
+
+- **Sub-periods** (Sharpe, rule vs hold): 1997–2007 0.32 vs 0.30; 2008–2019 0.68 vs 0.50; 2020–2026 0.62 vs
+  0.63. The whole lead is 2008–09: the rule was in cash for most of the crash.
+- **Next-open market orders:** 0.49 vs 0.47; costs $109k instead of $83k. **Cash at 0%:** 0.48 vs 0.46.
+- **All 18 VMA rules** (secondary): 10 of 18 have a higher Sharpe than buy and hold, ranging from 0.28
+  (VMA(1,50,0)) to 0.62 (VMA(5,200,0.01)). Picking the best of 18 after the fact is the snooping problem of
+  section 4; the slow rules (150 and 200 days) do better than the 50-day ones, which trade three times as
+  often.
+- **1994 start (pre-registered):** the same picture (0.51 vs 0.46), but 1994–96 is mostly cash for every run.
+
+The rule earns slightly less than buy and hold but with two-thirds of the volatility and well under half the
+drawdown, so its Sharpe ratio is a little higher. The difference is not statistically distinguishable from
+zero over 30 years, and random timing with the same exposure comes close (4 of 100 random runs did at least
+as well). It is consistent with sections 3 and 4: whatever timing value the rule has after 1987 is too weak to
+separate from luck.
 
 ## Not checked
 
@@ -120,5 +164,8 @@ Sharpe criterion (rules earn T-bills when neutral; benchmark Sharpe 0):
 - Yahoo's ^GSPC history before the S&P 500's 1957 launch must come from earlier, narrower S&P composites; how it was spliced was not checked.
 - The by-decade chart is descriptive and was not pre-registered.
 - The null-model shares use 500 series (resolution 0.002); RC / SPA use B = 500 (p-values ±0.02 near 0.05).
+- Part 5: passive limit fills on daily bars are optimistic (no queue position); the market-order runs are the
+  check. 100 random-timing runs give a p-value resolution of about 0.01; the 1997 p (0.0495) sits on the
+  threshold. SPY is a total-return series from Yahoo, not cross-checked.
 - The long/short statistics ignore costs and the T-bill rate on neutral days (as BLL and STW's mean
   criterion do); only the Sharpe criterion and part 5 include them.

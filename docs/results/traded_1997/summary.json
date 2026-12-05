@@ -1,0 +1,24 @@
+{
+  "start": "1997-01-02",
+  "end": "2026-11-30",
+  "rule_xs_sharpe": 0.5212167853257526,
+  "hold_xs_sharpe": 0.4594862289062461,
+  "sharpe_difference_interval": {
+    "p05": -0.17549363165687928,
+    "median": 0.051504509693162365,
+    "p95": 0.28086580228014374,
+    "actual": 0.06173055641950648
+  },
+  "null_runs": 100,
+  "null_p": 0.04950495049504951,
+  "null_median_xs_sharpe": 0.4012278984960137,
+  "null_p95_xs_sharpe": 0.5105680878270843,
+  "vma18_beating_hold": 10,
+  "success_criteria": {
+    "sharpe_diff_p05_above_zero": false,
+    "random_timing_p_below_0.05": true,
+    "market_orders_sharpe_above_hold": true
+  },
+  "works": false,
+  "runtime_seconds": 2900
+}
