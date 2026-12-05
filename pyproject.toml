@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "techrules"
+version = "0.1.0"
+description = "Replication of Brock, Lakonishok and LeBaron (1992) with post-publication data, data-snooping tests and realistic execution"
+readme = "README.md"
+requires-python = ">=3.11"
+# quantcore (index data path, backtester, costs, bootstrap tools) is installed first from its own repo:
+#   pip install "quantcore @ git+https://github.com/adibhos/quant-core@v0.4.0"
+dependencies = ["quantcore>=0.4.0", "numpy>=2.0", "pandas>=2.2", "scipy>=1.11"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5", "matplotlib>=3.8"]
+note = ["markdown>=3.5", "xhtml2pdf>=0.2.11"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --import-mode=importlib"
+filterwarnings = [
+    "ignore:Series.values returning an ndarray:DeprecationWarning",
+    "ignore:Series.values returning an ndarray",
+]
+
+[tool.ruff]
+line-length = 120
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "BLE"]

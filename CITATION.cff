@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Do simple technical trading rules still work? A replication of Brock, Lakonishok and LeBaron (1992)"
+abstract: "Replication of BLL (1992) on the S&P 500 index with post-publication data, bootstrap null models, White's Reality Check and Hansen's SPA, and the rules traded through a realistic execution engine."
+authors:
+  - family-names: Hossain
+    given-names: Adib
+    affiliation: Independent
+repository-code: "https://github.com/adibhos/technical-rules-replication"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-05"
+type: software
