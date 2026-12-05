@@ -64,7 +64,8 @@ def rule_stats(price: np.ndarray, rule: Rule, hold: int = HOLD_DAYS, start: int 
             "sell_gt0": float((sell > 0).mean()) if len(sell) else np.nan, "buy_sell": mb - ms,
             "t_buy": _t(mb, m, v, len(buy), n), "t_sell": _t(ms, m, v, len(sell), n),
             "t_buy_sell": _t(mb, ms, v, len(buy), len(sell)), "mean_all": m, "sd_all": float(np.sqrt(v)),
-            "n_all": n}
+            "n_all": n, "sd_buy": float(buy.std(ddof=1)) if len(buy) > 1 else np.nan,
+            "sd_sell": float(sell.std(ddof=1)) if len(sell) > 1 else np.nan}
 
 
 def table(price: np.ndarray, rules: list[Rule], hold: int = HOLD_DAYS, start: int = 0,

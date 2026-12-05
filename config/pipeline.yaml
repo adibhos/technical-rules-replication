@@ -63,9 +63,11 @@ risk:                           # core risk manager; limits are % of strategy ca
   var_derisk_multiple: 1.5
   max_stress_loss_pct: 0.60     # 2008-style replay on 98% equity is ~50%
   pair_loss_limit_pct: 1.0      # off: exits are the model's decision, not a per-position stop
-  daily_loss_reduce_pct: 0.10   # crash-day circuit breaker
-  drawdown_reduce_pct: 0.30
-  drawdown_flatten_pct: 0.45    # catastrophe guard only (buy and hold fell ~55% in 2008-09)
+  # Off (1.0): REDUCE blocks new entries, so these overlays would stop a long / cash rule re-entering
+  # and turn buy and hold into something else (it fell ~55% in 2008-09). Pre-registered (docs/preregistration.md).
+  daily_loss_reduce_pct: 1.0
+  drawdown_reduce_pct: 1.0
+  drawdown_flatten_pct: 1.0
   drawdown_rebase_sessions: 21
   on_strategy_error: halt
   max_orders_per_bar: 10
